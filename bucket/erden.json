@@ -1,15 +1,15 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
     "##": "Written by release/write-package-manifests.mjs in erden-sh/erden and updated by its release workflow.",
-    "version": "0.2.2",
+    "version": "0.3.0",
     "description": "Check, package and publish ontologies with the Erden registry",
     "homepage": "https://erden.sh",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/erden-sh/erden/releases/download/v0.2.2/erden-0.2.2-win32-x64.zip",
-            "hash": "6a4d4ff6b57c265563c6158d7fa022be95a14510a3049dc229b75f11bb9510d2",
-            "extract_dir": "erden-0.2.2-win32-x64"
+            "url": "https://github.com/erden-sh/erden/releases/download/v0.3.0/erden-0.3.0-win32-x64.zip",
+            "hash": "a77074d79cf41d91a6fcc85a5c9244c3566c298b71a44bc5c58ecf3ec4a5b43e",
+            "extract_dir": "erden-0.3.0-win32-x64"
         }
     },
     "bin": [
